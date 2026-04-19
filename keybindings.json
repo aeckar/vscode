@@ -1,0 +1,119 @@
+// Place your key bindings in this file to override the defaults
+[
+  {
+    "key": "ctrl+v",
+    "command": "extension.multiCommand.execute",
+    "args": {
+      "sequence": [
+        "editor.action.clipboardPasteAction",
+        "editor.action.formatDocument"
+      ]
+    }
+  },
+  {
+    "key": "alt+,",
+    "command": "cursorLineStart"
+  },
+  {
+    "command": "cursorLineEnd",
+    "key": "alt+."
+  },
+  {
+    "key": "shift+alt+,",
+    "command": "cursorLineStartSelect"
+  },
+  {
+    "key": "shift+alt+.",
+    "command": "cursorLineEndSelect"
+  },
+  {
+    "key": "alt+left",
+    "command": "cursorHome",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "home",
+    "command": "-cursorHome",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "shift+alt+left",
+    "command": "cursorHomeSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "shift+home",
+    "command": "-cursorHomeSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "alt+right",
+    "command": "cursorEnd",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "end",
+    "command": "-cursorEnd",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "shift+alt+right",
+    "command": "cursorEndSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "shift+end",
+    "command": "-cursorEndSelect",
+    "when": "textInputFocus"
+  },
+  {
+    "key": "shift+alt+right",
+    "command": "-editor.action.smartSelect.expand",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "shift+alt+left",
+    "command": "-editor.action.smartSelect.shrink",
+    "when": "editorTextFocus"
+  },
+  {
+    "key": "tab",
+    "command": "hsnips.nextPlaceholder",
+    "when": "editorTextFocus && hasNextTabstop && inSnippetMode && !suggestWidgetVisible && !tabShouldAcceptInlineEdit"
+  },
+  {
+    "key": "tab",
+    "command": "-hsnips.nextPlaceholder",
+    "when": "editorTextFocus && hasNextTabstop && inSnippetMode && !suggestWidgetVisible"
+  },
+  {
+    "key": "shift+tab",
+    "command": "hsnips.prevPlaceholder",
+    "when": "editorTextFocus && hasPrevTabstop && inSnippetMode && !suggestWidgetVisible && !tabShouldAcceptInlineEdit"
+  },
+  {
+    "key": "shift+tab",
+    "command": "-hsnips.prevPlaceholder",
+    "when": "editorTextFocus && hasPrevTabstop && inSnippetMode && !suggestWidgetVisible"
+  },
+  {
+    "key": "tab",
+    "command": "jumpToNextSnippetPlaceholder",
+    "when": "hasNextTabstop && inSnippetMode && textInputFocus && !suggestWidgetVisible && !tabShouldAcceptInlineEdit"
+  },
+  {
+    "key": "tab",
+    "command": "-jumpToNextSnippetPlaceholder",
+    "when": "hasNextTabstop && inSnippetMode && textInputFocus"
+  },
+  {
+    "key": "shift+tab",
+    "command": "jumpToPrevSnippetPlaceholder",
+    "when": "hasPrevTabstop && inSnippetMode && textInputFocus&& !suggestWidgetVisible && !tabShouldAcceptInlineEdit"
+  },
+  {
+    "key": "shift+tab",
+    "command": "-jumpToPrevSnippetPlaceholder",
+    "when": "hasPrevTabstop && inSnippetMode && textInputFocus"
+  }
+]
