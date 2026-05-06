@@ -7,7 +7,6 @@
   "git.confirmSync": false,
   "git.autofetch": true,
   "explorer.confirmPasteNative": false,
-  "chat.commandCenter.enabled": false,
   "editor.renderWhitespace": "none",
   "security.workspace.trust.untrustedFiles": "open",
   "js/ts.updateImportsOnFileMove.enabled": "always",
@@ -15,10 +14,71 @@
   "editor.wrappingIndent": "none",
   "html.format.indentInnerHtml": true,
   "editor.formatOnSave": true,
+  "editor.autoClosingBrackets": "never",
   "editor.formatOnType": true,
+  "editor.fontFamily": "JetBrains Mono, Menlo, Monaco, 'Courier New', monospace",
+  "editor.fontLigatures": false,
   "[html]": {
     "editor.defaultFormatter": "vscode.html-language-features",
   },
+  "tabout.charactersToTabOutFrom": [
+    {
+      "open": "[",
+      "close": "]"
+    },
+    {
+      "open": "{",
+      "close": "}"
+    },
+    {
+      "open": "(",
+      "close": ")"
+    },
+    {
+      "open": "'",
+      "close": "'"
+    },
+    {
+      "open": "\"",
+      "close": "\""
+    },
+    {
+      "open": ":",
+      "close": ":"
+    },
+    {
+      "open": "=",
+      "close": "="
+    },
+    {
+      "open": ">",
+      "close": ">"
+    },
+    {
+      "open": "<",
+      "close": "<"
+    },
+    {
+      "open": ".",
+      "close": "."
+    },
+    {
+      "open": "`",
+      "close": "`"
+    },
+    {
+      "open": ";",
+      "close": ";"
+    },
+    {
+      "open": ",",
+      "close": ","
+    },
+    {
+      "open": "|",
+      "close": "|"
+    },
+  ],
   "editor.formatOnPaste": true,
   "liveServer.settings.donotShowInfoMsg": true,
   "git.openRepositoryInParentFolders": "always",
@@ -44,88 +104,6 @@
     "markdown": false,
     "scminput": false,
   },
-  "rust-analyzer.completion.snippets.custom": {
-    /* --- STRUCTS WITH IMPL BLOCKS (si) --- */
-    "Struct + Impl (1 field)": {
-      "postfix": "si1",
-      "body": [
-        "struct ${1:Name} {",
-        "    ${2:field1}: ${3:Type},",
-        "}",
-        "",
-        "impl ${1:Name} {",
-        "    $0",
-        "}",
-      ],
-      "description": "Struct (1 field)",
-    },
-    "Struct + Impl (2 fields)": {
-      "postfix": "si2",
-      "body": [
-        "struct ${1:Name} {",
-        "    ${2:field1}: ${3:Type},",
-        "    ${4:field2}: ${5:Type},",
-        "}",
-        "",
-        "impl ${1:Name} {",
-        "    $0",
-        "}",
-      ],
-      "description": "Struct (2 fields)",
-    },
-    "Struct + Impl (3 fields)": {
-      "postfix": "si3",
-      "body": [
-        "struct ${1:Name} {",
-        "    ${2:field1}: ${3:Type},",
-        "    ${4:field2}: ${5:Type},",
-        "    ${6:field3}: ${7:Type},",
-        "}",
-        "",
-        "impl ${1:Name} {",
-        "    $0",
-        "}",
-      ],
-      "description": "Struct (3 fields)",
-    },
-    /* --- JUST STRUCTS (s) --- */
-    "Struct (1 field)": {
-      "postfix": "s1",
-      "body": [
-        "struct ${1:Name} {",
-        "    ${2:field1}: ${3:Type},",
-        "}",
-        "",
-        "$0",
-      ],
-      "description": "Struct (1 field)",
-    },
-    "Struct (2 fields)": {
-      "postfix": "s2",
-      "body": [
-        "struct ${1:Name} {",
-        "    ${2:field1}: ${3:Type},",
-        "    ${4:field2}: ${5:Type},",
-        "}",
-        "",
-        "$0",
-      ],
-      "description": "Struct (2 fields)",
-    },
-    "Struct (3 fields)": {
-      "postfix": "s3",
-      "body": [
-        "struct ${1:Name} {",
-        "    ${2:field1}: ${3:Type},",
-        "    ${4:field2}: ${5:Type},",
-        "    ${6:field3}: ${7:Type},",
-        "}",
-        "",
-        "$0",
-      ],
-      "description": "Struct (3 fields)",
-    },
-  },
   "security.workspace.trust.enabled": false,
   "[jsonc]": {
     "editor.defaultFormatter": "vscode.json-language-features",
@@ -134,7 +112,7 @@
     "TODO",
     "todo",
     "FIXME",
-    "fixme"
+    "fixme",
   ],
   "autoSemicolon.supportedLanguageId.autoInsertSemicolon": "javascript,typescript,php,perl,c,objective-c,cpp,objective-cpp,csharp,dart,java,swift,ruby,rust",
   "docker.extension.dockerEngineAvailabilityPrompt": false,
@@ -155,4 +133,18 @@
     "https://schemastore.azurewebsites.net/": true,
     "https://www.schemastore.org/": true
   },
+  "python.analysis.typeCheckingMode": "standard",
+  "editor.acceptSuggestionOnEnter": "off",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "prettier.tabWidth": 4,
+  "workbench.colorTheme": "GitHub Dark Colorblind (Beta)",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "debug.onTaskErrors": "debugAnyway",
 }

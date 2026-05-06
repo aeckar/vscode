@@ -115,5 +115,15 @@
     "key": "shift+tab",
     "command": "-jumpToPrevSnippetPlaceholder",
     "when": "hasPrevTabstop && inSnippetMode && textInputFocus"
+  },
+  {
+    "key": "ctrl+shift+backspace",
+    "command": "editor.action.deleteLines",
+    "when": "textInputFocus && !editorReadonly"
+  },
+  {
+    "key": "ctrl+shift+k",
+    "command": "-editor.action.deleteLines",
+    "when": "textInputFocus && !editorReadonly"
   }
 ]
